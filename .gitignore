@@ -1,0 +1,7 @@
+﻿# Large files and outputs
+output_videos/
+runs/
+models/best.pt
+yolov8x.pt
+*.avi
+*.pt
